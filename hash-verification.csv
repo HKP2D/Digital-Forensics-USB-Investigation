@@ -1,0 +1,9 @@
+artifact,algorithm,digest,stage,observed_result
+usb-mount/TRANSFER.TXT,SHA-256,3b93ae1e020b66cf5c05f1f01b5f7650324475aca3bf22c029e823f215b09b17,before simulated deletion,baseline
+recovered-transfer.txt,SHA-256,3b93ae1e020b66cf5c05f1f01b5f7650324475aca3bf22c029e823f215b09b17,after recovery,OK
+evidence.img,SHA-256,267640d6038bb21bb26b27b9c7cae8d431a97a5e2a58404d5ba8c0fbf3ab8efd,before analysis,baseline
+working.img,SHA-256,267640d6038bb21bb26b27b9c7cae8d431a97a5e2a58404d5ba8c0fbf3ab8efd,before analysis,match
+Autopsy image img1,MD5,f529b245bb9a8b2253ed5e6cde2bdd1a,import,calculated
+evidence.img,SHA-256,267640d6038bb21bb26b27b9c7cae8d431a97a5e2a58404d5ba8c0fbf3ab8efd,after analysis,OK
+working.img,SHA-256,267640d6038bb21bb26b27b9c7cae8d431a97a5e2a58404d5ba8c0fbf3ab8efd,after analysis,match
+autopsy-cases/CyberLab_USB_001/CyberLab_USB/images/working.img,SHA-256,267640d6038bb21bb26b27b9c7cae8d431a97a5e2a58404d5ba8c0fbf3ab8efd,after analysis,match

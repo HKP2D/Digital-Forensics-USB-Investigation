@@ -1,0 +1,4 @@
+name,original_synthetic_name,metadata_address,allocation,size_bytes,first_listed_sector,description
+REPORT.TXT,REPORT.TXT,4,allocated,44,,Fictional internal report
+ACCESS.LOG,ACCESS.LOG,5,allocated,73,,Synthetic transfer event with explicit timezone offset
+_RANSFER.TXT,TRANSFER.TXT,6,not allocated,62,176,Deleted fictional transfer note recovered and hash-verified

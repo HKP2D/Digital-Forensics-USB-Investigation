@@ -1,0 +1,8 @@
+timestamp_utc,source,metadata_address,field,allocation,notes
+2026-12-23T10:21:16Z,REPORT.TXT,4,written,allocated,FAT timestamp interpreted as UTC
+2026-12-23T10:21:17Z,REPORT.TXT,4,created,allocated,FAT timestamp interpreted as UTC
+2026-12-23T10:21:18Z,ACCESS.LOG,5,written,allocated,FAT timestamp interpreted as UTC
+2026-12-23T10:21:19Z,ACCESS.LOG,5,created,allocated,FAT timestamp interpreted as UTC
+2026-12-23T10:21:19Z,ACCESS.LOG,5,simulated transfer statement,allocated,Converted from 2026-12-23T05:21:19-05:00; synthetic content
+2026-12-23T10:21:20Z,_RANSFER.TXT,6,written,not allocated,FAT timestamp interpreted as UTC
+2026-12-23T10:21:21Z,_RANSFER.TXT,6,created,not allocated,FAT timestamp interpreted as UTC; exact deletion time not available
